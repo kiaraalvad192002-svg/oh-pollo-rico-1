@@ -1,0 +1,16 @@
+OH POLLO RICO — Aplicación web instalable
+
+1. Publica TODOS los archivos de esta carpeta juntos en un alojamiento web HTTPS (por ejemplo, un servicio de alojamiento estático). No basta con abrir el ZIP o index.html desde Archivos del iPad.
+2. Abre la dirección HTTPS publicada en Safari en el iPad. Espera a que cargue completamente.
+3. Compartir > Añadir a pantalla de inicio > Añadir. Abre la app desde su icono. La opción puede variar según la versión de iPadOS.
+4. Usa Inventario para entradas y tickets; Movimientos para consumos, bajas y gastos en efectivo; Cierre de caja para Yape, fondo y efectivo contado. Registra el inventario físico antes de cerrar.
+5. Historial permite exportar e importar respaldos JSON. Guarda respaldos regularmente fuera del navegador. Los datos son locales al navegador/dispositivo, sin cuentas ni sincronización. Safari y la app de inicio pueden tener almacenamiento separado: registra siempre desde la misma app y verifica el respaldo. No borres datos del sitio.
+6. El modo sin conexión requiere una primera carga completa por HTTPS y que el navegador conserve la caché. Verifica el funcionamiento en modo avión antes de usarlo en caja.
+
+Precios: 1/8 S/15; 1/4 S/22; 1/2 S/40; entero S/70. El consumo de dueño, municipalidad, personal, cortesías y merma descuenta inventario, no dinero. Los gastos e ingresos adicionales registrados son solo en efectivo. El resto de ventas tras Yape se considera efectivo. No hay conexión automática con Yape.
+
+Este paquete no está publicado en internet. No incluye servidor, usuarios ni sincronización. Prueba con datos ficticios antes de usarlo en caja real.
+
+Versión 2: pestaña Gaseosas. Por producto: saldo inicial + llegadas - otras salidas - saldo final = ventas estimadas. El saldo final del día anterior se propone como inicial del siguiente día registrado. Ingrese 0 si no quedó ninguna. Las ventas de gaseosas se suman a caja cuando se ingresa el conteo final. Registre cortesías, consumo y roturas en otras salidas para no contarlas como ventas. Escocesa 1.5 L se maneja como un solo producto; confirme su presentación. No hay registro individual de hora de entrega: acumule las entradas del día.
+
+V6: Logo transparente integrado en cabecera, sin recuadro.
