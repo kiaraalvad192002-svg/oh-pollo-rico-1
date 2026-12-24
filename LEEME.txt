@@ -14,3 +14,5 @@ Este paquete no está publicado en internet. No incluye servidor, usuarios ni si
 Versión 2: pestaña Gaseosas. Por producto: saldo inicial + llegadas - otras salidas - saldo final = ventas estimadas. El saldo final del día anterior se propone como inicial del siguiente día registrado. Ingrese 0 si no quedó ninguna. Las ventas de gaseosas se suman a caja cuando se ingresa el conteo final. Registre cortesías, consumo y roturas en otras salidas para no contarlas como ventas. Escocesa 1.5 L se maneja como un solo producto; confirme su presentación. No hay registro individual de hora de entrega: acumule las entradas del día.
 
 V6: Logo transparente integrado en cabecera, sin recuadro.
+
+V8: Agua Cielo 625 ml S/2 agregada a bebidas. Los registros cerrados anteriores se migran con cero para productos nuevos. En dias abiertos, complete el conteo final. Mantenga un respaldo antes de actualizar.
