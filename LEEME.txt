@@ -16,3 +16,5 @@ Versión 2: pestaña Gaseosas. Por producto: saldo inicial + llegadas - otras sa
 V6: Logo transparente integrado en cabecera, sin recuadro.
 
 V8: Agua Cielo 625 ml S/2 agregada a bebidas. Los registros cerrados anteriores se migran con cero para productos nuevos. En dias abiertos, complete el conteo final. Mantenga un respaldo antes de actualizar.
+
+V10: Coca-Cola e Inca Kola medianas corregidas a 600 ml; precios y registros sin cambios. Fanta se mantiene en 500 ml.
